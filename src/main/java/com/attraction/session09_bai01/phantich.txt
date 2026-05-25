@@ -1,0 +1,6 @@
+Tại sao không dùng System.out.println() trên Production
+Không lưu trữ được lịch sử log lâu dài, server restart là mất hết thông tin.
+
+Không phân biệt được mức độ log như INFO, WARN, ERROR nên khó debug và giám sát hệ thống.
+
+Không tối ưu hiệu năng, khó tìm kiếm và quản lý log khi ứng dụng có nhiều request đồng thời.
